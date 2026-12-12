@@ -1,0 +1,9 @@
+{
+    "name": "osis-smart/aplikasi",
+    "description": "Aplikasi Manajemen Kegiatan OSIS",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*"
+    }
+}

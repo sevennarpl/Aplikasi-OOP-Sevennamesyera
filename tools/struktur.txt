@@ -1,0 +1,171 @@
+apkoopbukuosissevennamesyera/
+│
+├── index.php
+├── koneksi.php
+├── composer.json
+├── buatuser.php
+├── .htaccess
+│
+├── tools/
+│   ├── pedomanbukuosis.docx
+│   ├── strukturdb.sql
+│   └── strukturapk.txt
+│
+├── src/
+│   │
+│   ├── Core/
+│   │   ├── Database.php
+│   │   ├── Router.php
+│   │   └── Auth.php
+│   │   └── helpers.php
+│   │   └── bootstrap.php
+│   │
+│   │
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── Kategori.php
+│   │   ├── Lokasi.php
+│   │   ├── Agenda.php
+│   │   ├── Dokumentasi.php
+│   │   └── Laporan.php
+│   │
+│   └── Controllers/
+│       ├── LandingController.php
+│       ├── AuthController.php
+│       ├── DashboardController.php
+│       ├── UserController.php
+│       ├── KategoriController.php
+│       ├── LokasiController.php
+│       ├── AgendaController.php
+│       ├── KalenderController.php
+│       ├── DokumentasiController.php
+│       ├── LaporanController.php
+│       ├── ProfilController.php
+│       └── PengaturanController.php
+│
+├── views/
+│   │
+│   ├── component/
+│   │   │
+│   │   ├── landing/
+│   │   │   ├── navbar.php
+│   │   │   ├── footer.php
+│   │   │   └── slider.php
+│   │   │
+│   │   ├── user/
+│   │   │   ├── navbar.php
+│   │   │   ├── sidebar-admin.php
+│   │   │   ├── sidebar-petugas.php
+│   │   │   ├── card-statistik.php
+│   │   │   ├── kalender-widget.php
+│   │   │   ├── agenda-terbaru.php
+│   │   │   ├── notifikasi.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── header.php
+│   │   └── footerjs.php
+│   │
+│   ├── Landing/
+│   │   ├── home.php
+│   │   ├── agenda.php
+│   │   ├── detailagenda.php
+│   │   ├── dokumentasi.php
+│   │   ├── tentang.php
+│   │   └── kontak.php
+│   │
+│   ├── Auth/
+│   │   └── login.php
+│   │
+│   ├── Dashboard/
+│   │   ├── admin.php
+│   │   └── petugas.php
+│   │
+│   ├── User/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Kategori/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Lokasi/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Agenda/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   ├── show.php
+│   │   └── kalender.php
+│   │
+│   ├── Dokumentasi/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Laporan/
+│   │   ├── index.php
+│   │   ├── laporanharian.php
+│   │   ├── cetaklaporanharian.php
+│   │   ├── laporanbulanan.php
+│   │   ├── cetaklaporanbulanan.php
+│   │   ├── laporantahunan.php
+│   │   └── cetaklaporantahunan.php
+│   │
+│   ├── Profil/
+│   │   └── index.php
+│   │
+│   ├── Pengaturan/
+│   │   └── index.php
+│   │
+│   └── Errors/
+│       ├── 403.php
+│       └── 404.php
+│
+├── assets/
+│   │
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── landing.css
+│   │   ├── login.css
+│   │   ├── dashboard.css
+│   │   ├── agenda.css
+│   │   ├── kalender.css
+│   │   ├── dokumentasi.css
+│   │   ├── laporan.css
+│   │   └── responsive.css
+│   │
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── dashboard.js
+│   │   ├── agenda.js
+│   │   ├── kalender.js
+│   │   ├── dokumentasi.js
+│   │   └── validasi.js
+│   │
+│   ├── plugins/
+│   │
+│   └── images/
+│       ├── logo/
+│       ├── slider/
+│       ├── user/
+│       ├── agenda/
+│       ├── dokumentasi/
+│       └── default/
+│
+├── storage/
+│   ├── uploads/
+│   │   ├── user/
+│   │   └── dokumentasi/
+│   │
+│   └── logs/
+│
+└── vendor/
